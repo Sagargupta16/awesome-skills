@@ -457,6 +457,7 @@ Multi-skill packs and plugin marketplaces, listed once as a whole.
 
 | Collection                                                                                                        | Description                                                                     | Works with                             |
 | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------- |
+| [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)                                 | Thirteen skills for evidence-first coding with a pre-done evidence check        | Claude Code, Codex, Cursor             |
 | [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills)                                       | Large installable library of SKILL.md playbooks with a catalog and CLI          | Claude Code, Codex, Cursor, Gemini CLI |
 | [AgentSys](https://github.com/agent-sh/agentsys)                                                                  | Plugins, agents and skills for PR, review, CI and branch workflows              | Claude Code, Codex, Cursor             |
 | [AI Research Skills](https://github.com/Orchestra-Research/AI-Research-SKILLs)                                    | Large library of skills for AI research, training, inference and paper writing  | Claude Code, Codex, Cursor, Gemini CLI |
