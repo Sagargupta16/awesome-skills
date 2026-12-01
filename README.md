@@ -307,6 +307,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [GRC Skills](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance)            | Compliance guidance for ISO 27001, SOC 2, GDPR, HIPAA and more                  | Claude Code                         |
 | [OWASP Security](https://github.com/agamm/claude-code-owasp)                                       | Review code against current OWASP Top 10 security practices                     | Claude Code                         |
 | [Pashov Audit Group Skills](https://github.com/pashov/skills)                                      | Solidity security audit skills for smart contract codebases                     | Claude Code, Codex, Cursor, Copilot |
+| [Skill Audit Guard](https://github.com/hariverse-labs/skill-audit-guard-sample)                    | Batch-audit SKILL.md skills for format errors, broken refs, and risky scripts   | Claude Code                      |
 | [Trail of Bits skills](https://github.com/trailofbits/skills)                                      | Security research, vulnerability detection and audit workflows as plugins       | Claude Code, Codex                  |
 
 ### Writing & Content
