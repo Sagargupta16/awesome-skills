@@ -191,7 +191,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | Skill                                                              | Description                                                                   | Works with                          |
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------- | ----------------------------------- |
 | [Codex PPT](https://github.com/ningzimu/codex-ppt-skill)           | Generate image-based PPT decks from articles with GPT-Image-2                 | Claude Code, Codex                  |
-| [Document Signer](https://github.com/shanstud/document-signer-skill) | Sign, merge and split PDFs locally with no uploads; companion free in-browser signer | Any |
+| [Document Signer](https://github.com/shanstud/document-signer-skill) | Sign, merge and split PDFs locally; companion in-browser signer | Any |
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | Build HTML slide decks from scratch or by converting PowerPoint files         | Claude Code, Codex, Gemini CLI      |
 | [Google Workspace CLI](https://github.com/googleworkspace/cli)     | One CLI for Drive, Gmail, Calendar and Sheets, with a skill per service       | Gemini CLI                          |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)   | Skill for single-file HTML slide decks, covers and matching image prompts     | Claude Code, Codex                  |
