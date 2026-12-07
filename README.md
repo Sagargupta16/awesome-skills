@@ -517,6 +517,7 @@ Validators, linters, installers and registries for skills.
 ## Tutorials & Articles
 
 - [Best practices for skill creators](https://agentskills.io/skill-creation/best-practices) - How to ground a skill in real expertise and keep it well scoped.
+- [ChatGPT in Excel: clean and reconcile 59,157 GL rows](https://agentsfinance.io/entries/tutorial-chatgpt-excel-agent-gl-cleanup-trial-balance-reconciliation-skill-2026/) - Walkthrough of a custom ChatGPT for Excel skill that cleans a general ledger export and reconciles it to the trial balance, on simulated data.
 - [Equipping agents with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) - Anthropic's October 2025 introduction to skills as folders of instructions, scripts and resources.
 - [Evaluating skill output quality](https://agentskills.io/skill-creation/evaluating-skills) - How to test whether a skill works reliably, using eval-driven iteration.
 - [Extend Claude with skills](https://code.claude.com/docs/en/skills) - Claude Code's guide: writing a SKILL.md, invoking skills and what Claude Code adds on top of the open standard.
