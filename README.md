@@ -145,6 +145,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | Skill                                                                          | Description                                                                      | Works with                               |
 | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ---------------------------------------- |
 | [Dev Browser](https://github.com/SawyerHood/dev-browser)                       | Browser automation CLI that lets agents drive Chrome with short scripts          | Claude Code, Codex                       |
+| [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua/tree/main/skills/heizi-shuohua) | Audit sites, repos, and code with zero-dep probes and Appeals Court clapbacks | Claude Code, Codex, Cursor |
 | [Oh My Android](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) | Check and drive an Android emulator UI, with layout bounds in dp, via MCP        | Claude Code, Codex, Cursor               |
 | [Playwright CLI](https://github.com/microsoft/playwright-cli)                  | Playwright command line tool with a skill for browser automation and web testing | Claude Code, Copilot                     |
 | [Playwright Skill (lackeyjb)](https://github.com/lackeyjb/playwright-skill)    | Skill that has agents write and run Playwright scripts on the fly                | Any                                      |
