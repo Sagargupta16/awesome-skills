@@ -196,6 +196,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Google Workspace CLI](https://github.com/googleworkspace/cli)     | One CLI for Drive, Gmail, Calendar and Sheets, with a skill per service       | Gemini CLI                          |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)   | Skill for single-file HTML slide decks, covers and matching image prompts     | Claude Code, Codex                  |
 | [huashu-md-html](https://github.com/alchaincyf/huashu-md-html)     | Convert files to markdown, then to styled HTML or publisher-ready docx        | Claude Code, Codex, Cursor          |
+| [HumanPen](https://github.com/humanpen/humanpen-skill)               | Native in-place rewrite for whole .docx/.pptx (incl. Arabic body text)        | Claude Code, Codex, Cursor          |
 | [Kami](https://github.com/tw93/Kami)                               | Layout rules and templates for agent-made PDF, PNG and PowerPoint documents   | Claude Code, Codex, Cursor          |
 | [Mck PPT Design](https://github.com/likaku/Mck-ppt-design-skill)   | Consulting-style editable PowerPoint decks with native shapes and charts      | Claude Code, Cursor                 |
 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)                | Single-binary CLI that lets agents create and edit Word, Excel and PowerPoint | Claude Code, Codex, Cursor, Copilot |
