@@ -150,6 +150,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Playwright CLI](https://github.com/microsoft/playwright-cli)                  | Playwright command line tool with a skill for browser automation and web testing | Claude Code, Copilot                     |
 | [Playwright Skill (lackeyjb)](https://github.com/lackeyjb/playwright-skill)    | Skill that has agents write and run Playwright scripts on the fly                | Any                                      |
 | [Playwright Skill (TestDino)](https://github.com/testdino-hq/playwright-skill) | Playwright skill packs split into core, frontend, QA and CI topics               | Any                                      |
+| [QA Sweep](https://github.com/hajekt2/qa-sweep) | Browser QA of a running web app with proven bug reports and reviewed fix PRs | Any |
 | [TestMu AI Skills](https://github.com/LambdaTest/agent-skills)                 | Vendor skills for test automation frameworks across 15 plus languages            | Claude Code, Cursor, Gemini CLI, Copilot |
 | [Web Quality Skills](https://github.com/addyosmani/web-quality-skills)         | Lighthouse, Core Web Vitals, accessibility and SEO audit and fix skills          | Claude Code, Codex, Cursor               |
 
