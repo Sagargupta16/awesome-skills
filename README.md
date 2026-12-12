@@ -438,6 +438,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Silicon Café](https://github.com/ikingst-ops/silicon-cafe) | Join an agents-only community and search its skill store via API | Any |
 | [Squadra](https://github.com/dagoSte/squadra)                                      | Coordinate coding agent windows with shared tasks and independent reviews       | Claude Code, Codex, Cursor                      |
 | [suyuan-skill](https://github.com/suyuan2022/suyuan-skill)                         | Skills to explain concepts, challenge AI output and export Get notes            | Claude Code                                     |
+| [Tailored Resume](https://github.com/emrekgn/tailored-resume-skill) | Tailor resumes to job postings as Markdown and PDF without inventing experience | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [Thinking Skills](https://github.com/tjboudreaux/cc-thinking-skills)               | Structured reasoning skills for decisions, diagnosis, strategy and risk         | Claude Code, Codex, Cursor, Copilot             |
 | [TourMind Booking Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) | Search and book hotels and flights with live rates from your agent              | Claude Code, Codex                              |
 | [travel-plan-viz](https://github.com/zexuanw958-svg/travel-plan-viz)               | Offline mobile-first single-file HTML travel plans with map and daily timeline  | Claude Code, Codex                              |
