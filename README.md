@@ -318,6 +318,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------- |
 | [Aaron Marketing Skills](https://github.com/aaron-he-zhu/aaron-marketing-skills)   | 120 marketing skills across seven disciplines including SEO, GEO and content     | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [Affiliate Skills](https://github.com/Affitor/affiliate-skills)                    | Affiliate marketing skills from program research to content and landing pages    | Claude Code, Cursor, Gemini CLI                 |
+| [agent-data-skills](https://github.com/skillpantry/agent-data-skills) | Verified Japanese facts and keigo data packs (SKILL.md + JSON), free samples | Any |
 | [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill)            | SEO audits with 16 sub-skills and evidence-collecting scripts                    | Claude Code, Codex, Cursor, Copilot             |
 | [Amazon Skills (Nexscope)](https://github.com/nexscope-ai/Amazon-Skills)           | Keyword research, listing, FBA and PPC skills for Amazon sellers                 | Claude Code, Codex, Cursor                      |
 | [Anti-Defensive Writing](https://github.com/Kiterlin/anti-defensive-writing)       | Remove hedging and stacked disclaimers from academic and technical prose         | Claude Code, Codex                              |
