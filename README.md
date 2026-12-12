@@ -399,6 +399,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Startup Skill](https://github.com/ferdinandobons/startup-skill)                                               | Market research, competitor analysis and planning skills for startup ideas       | Claude Code                                     |
 | [Video Fetcher to Markdown](https://github.com/JimmySadek/video-fetcher-to-markdown)                           | Turn video links into Obsidian-ready Markdown notes with transcripts             | Claude Code, Codex, Cursor, Gemini CLI          |
 | [YouTube Skills](https://github.com/ZeroPointRepo/youtube-skills)                                              | YouTube transcripts, video search, channel and playlist data for agents          | Claude Code, Codex, Cursor                      |
+| [YouTube Transcript](https://github.com/tubeagentkit/youtube-transcript-skills) | Fetch YouTube transcripts, search videos and browse channels and playlists | Claude Code, Codex, Cursor |
 
 ### Productivity
 
