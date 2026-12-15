@@ -213,6 +213,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Anatomy](https://github.com/wheresryan22/anatomy)                                         | Build interactive isometric SVG figures that explain technical ideas             | Claude Code, Codex                              |
 | [Anidoodle](https://github.com/alexgreensh/anidoodle)                                      | Illustrations, loops, films and interactive web art written as code in 32 styles | Claude Code, Codex                              |
 | [App Store Screenshots](https://github.com/ParthJadhav/app-store-screenshots)              | Scaffold a Next.js editor that exports App Store and Google Play screenshots     | Claude Code, Codex, Cursor                      |
+| [Apple Design Principles](https://github.com/amitpatharkar/apple-design-principles) | Design and review Apple platform UI using Human Interface Guidelines summaries | Any |
 | [Appllama Skills](https://github.com/Appllama/appllama-skills)                             | Mobile app design research and native-feeling Expo screen building skills        | Claude Code, Codex, Cursor                      |
 | [Arabic Landing Page Kit Lite](https://github.com/medenh/arabic-landing-page-kit-lite) | Generate an editable Arabic RTL service page from a JSON brief | Claude Code, Codex |
 | [Archify](https://github.com/tt-a1i/archify)                                               | Turns ideas, plans or codebases into interactive architecture diagrams           | Claude Code, Codex, Cursor                      |
