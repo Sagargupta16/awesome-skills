@@ -472,6 +472,7 @@ Multi-skill packs and plugin marketplaces, listed once as a whole.
 | [AI Research Skills](https://github.com/Orchestra-Research/AI-Research-SKILLs)                                    | Large library of skills for AI research, training, inference and paper writing  | Claude Code, Codex, Cursor, Gemini CLI |
 | [AI Skills (sanjay3290)](https://github.com/sanjay3290/ai-skills)                                                 | Portable skills for databases, messaging, research, TTS, DevOps and Google apps | Claude Code, Codex, Cursor, Gemini CLI |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)                                   | Hundreds of skills and plugins across engineering, marketing and product        | Claude Code, Codex, Cursor, Gemini CLI |
+| [aruntito/skills](https://github.com/aruntito/skills) | 99 MIT Agent Skills from real AI mistakes, brief-first to ship-verified | Any |
 | [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) | Six skills for LinkedIn prospecting and cold email, from personas to follow-ups | Claude Code |
 | [Build with Claude](https://github.com/davepoon/buildwithclaude)                                                  | Plugin marketplace of Claude Code agents, commands, hooks and skills            | Claude Code                            |
 | [ChordSI](https://github.com/tuantqse90/chordsi) | Web3 skills for token checks, wallet PnL, smart money and swaps you sign | Any |
