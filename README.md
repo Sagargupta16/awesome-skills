@@ -513,6 +513,7 @@ Multi-skill packs and plugin marketplaces, listed once as a whole.
 
 Validators, linters, installers and registries for skills.
 
+- [calmer-skill-scanner](https://github.com/0xArios/calmer-internet/tree/main/packages/skill-scanner) - Scanner for agent skills that flags prompt injection, hidden Unicode and exfiltration chains; runs in the browser, as a CLI and in CI with no upload.
 - [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) - Converts documentation sites, repositories and PDFs into skills, with conflict detection.
 - [skill-validator](https://github.com/agent-ecosystem/skill-validator) - CLI that validates skill packages against the spec and scores content quality, links and token cost.
 - [skillcheck](https://github.com/Sagargupta16/skillcheck) - Conformance suite that lints SKILL.md against the spec and tests skills on real agent runtimes.
