@@ -306,6 +306,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 
 | Skill                                                                                              | Description                                                                     | Works with                          |
 | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------- |
+| [Agent Preflight Lite](https://github.com/gggghf/minglun-liu-skills) | Five-check preflight audit for agent repos with evidence-backed verdict | Claude Code |
 | [AIG Agent Red Team](https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam) | Authorized red-team assessment of agents, MCP servers and skills                | Claude Code, Cursor                 |
 | [Cloudflare security-audit skill](https://github.com/cloudflare/security-audit-skill)              | Multi-phase security audit workflow with independently verified findings        | Any                                 |
 | [ctf-skills](https://github.com/ljagiello/ctf-skills)                                              | CTF skills for web exploitation, pwn, crypto, reverse engineering and forensics | Any                                 |
