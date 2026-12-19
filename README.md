@@ -520,6 +520,7 @@ Validators, linters, installers and registries for skills.
 - [SkillOpt](https://github.com/microsoft/SkillOpt) - Microsoft's optimizer that improves skill text through trajectory-driven edits and validation gates.
 - [skills CLI](https://github.com/vercel-labs/skills) - The `npx skills` installer that adds skills from GitHub repositories to dozens of coding agents.
 - [skills.sh](https://skills.sh) - A directory for discovering and installing agent skills, tied to the skills CLI.
+- [skillscan](https://github.com/RakTikoo/skillscan) - Offline, deterministic scanner that checks AI agent skill files (SKILL.md) for security risks.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA's scanner that checks skills for prompt injection, exfiltration and risky patterns before install.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Snyk's scanner for agent components, MCP servers and skills, looking for prompt injection and vulnerabilities.
 - [UI Skills](https://github.com/ibelick/ui-skills) - Registry, CLI and MCP server of UI skills for design engineers, plus its own baseline UI skills.
