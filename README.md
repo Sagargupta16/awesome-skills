@@ -175,6 +175,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Playwright Skill (TestDino)](https://github.com/testdino-hq/playwright-skill) | Playwright skill packs split into core, frontend, QA and CI topics               | Any                                      |
 | [QA Sweep](https://github.com/hajekt2/qa-sweep) | Browser QA of a running web app with proven bug reports and reviewed fix PRs | Any |
 | [Site Auditor](https://github.com/Bxci/site-auditor) | Audit websites for Hebrew RTL copy, AI-slop design and broken UI | Claude Code |
+| [StaticBox Staging Checks](https://github.com/staticbox-co/staticbox-staging-checks/tree/main/skills/staticbox-staging-checks) | Check a preview deploy in hosted Chrome for errors, broken assets and overflow | Claude Code, Codex, Copilot |
 | [TestMu AI Skills](https://github.com/LambdaTest/agent-skills)                 | Vendor skills for test automation frameworks across 15 plus languages            | Claude Code, Cursor, Gemini CLI, Copilot |
 | [Web Quality Skills](https://github.com/addyosmani/web-quality-skills)         | Lighthouse, Core Web Vitals, accessibility and SEO audit and fix skills          | Claude Code, Codex, Cursor               |
 
