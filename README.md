@@ -2,7 +2,24 @@
 
 > [Agent Skills](https://agentskills.io/) are folders of instructions, scripts and resources, each with a `SKILL.md` file, that coding agents such as Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot load on demand. The format is an open standard.
 
-**Browse it as a searchable site: [sagargupta.online/awesome-skills](https://sagargupta.online/awesome-skills/)**, with search, category and agent filters, and live stars. It is rebuilt from this README every hour.
+[![Awesome Agent Skills: every skill checked before it is listed](site/banner.svg)](#contents)
+
+[![GitHub stars](https://img.shields.io/github/stars/Sagargupta16/awesome-skills?style=flat-square&labelColor=0a0b0d&color=5eb1ff)](https://github.com/Sagargupta16/awesome-skills) [![Contributors](https://img.shields.io/github/contributors/Sagargupta16/awesome-skills?style=flat-square&labelColor=0a0b0d&color=5eb1ff)](https://github.com/Sagargupta16/awesome-skills/graphs/contributors) [![Last commit](https://img.shields.io/github/last-commit/Sagargupta16/awesome-skills?style=flat-square&labelColor=0a0b0d&color=5eb1ff)](https://github.com/Sagargupta16/awesome-skills/commits/main)
+
+**Let your agent search this list.** Install the [finder skill](skills/find-agent-skill/SKILL.md), then ask "is there a skill for reviewing Terraform?":
+
+```bash
+npx skills add Sagargupta16/awesome-skills
+```
+
+No Node.js? `gh skill install Sagargupta16/awesome-skills find-agent-skill` does the same with the GitHub CLI.
+
+**Or browse it yourself** at [sagargupta.online/awesome-skills](https://sagargupta.online/awesome-skills/), with search, category and agent filters, live stars and an install command to copy for each skill. It is rebuilt from this README every hour, and so are these:
+
+<a href="https://sagargupta.online/awesome-skills/"><img src="https://sagargupta.online/awesome-skills/most-starred.svg" width="400" alt="The most-starred skills on the list right now"></a>
+<a href="https://sagargupta.online/awesome-skills/?sort=added"><img src="https://sagargupta.online/awesome-skills/just-added.svg" width="400" alt="The newest entries on the list"></a>
+
+**Wrote a skill?** [Adding it](#contributing) takes one form or one table row, and no minimum star count. Once it merges it shows in "Just added" above.
 
 **This list is curated, not exhaustive, and open to anyone.** The point of it is that everything on it has been checked. Curated does not mean famous: your project needs no minimum star count or age, and submitting your own skill is welcome. Every entry:
 
