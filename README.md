@@ -374,6 +374,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Sepia](https://github.com/Nanako0129/sepia)                                       | De-AI editing for fiction and professional documents, with a general router      | Claude Code, Codex                              |
 | [Site Health Check](https://github.com/lalawgwg99/seo-audit-skill/tree/main/skills/seo-audit) | Score a URL on SEO, design and security with evidence and a fix list | Any |
 | [shuorenhua](https://github.com/MrGeDiao/shuorenhua)                               | Chinese rewrite skill that cuts filler and stock phrases while keeping facts     | Claude Code, Codex, Cursor                      |
+| [SKJ SEO Skill](https://github.com/Vesperloom/skj-seo-skill) | Elite SEO audits, WordPress, hreflang and GEO for agents, with auditor | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [sloptrim](https://github.com/seyedehsanhadi/sloptrim)                             | Detect AI-writing patterns in prose files and ask the agent to fix them          | Claude Code, Codex, Cursor                      |
 | [Social Account Doctor](https://github.com/JuneYaooo/social-account-doctor)        | Account checkups and top-post teardowns for Chinese social platforms             | Claude Code, Codex, Cursor                      |
 | [speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw)                 | Traditional Chinese rewrite skill that fixes AI-sounding phrasing and marks      | Claude Code, Codex, Cursor                      |
