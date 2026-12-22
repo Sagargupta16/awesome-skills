@@ -91,7 +91,7 @@ class Page:
 
     slug: str = ""  # folder under the site root; "" is the home page
     label: str = ""
-    title: str = "Awesome Agent Skills: {n} checked skills for coding agents"
+    title: str = "Awesome Agent Skills, Checked: {n} skills for coding agents"
     description: str = (
         "A curated, CI-checked list of {n} Agent Skills across {c} categories, plus"
         " collections, tools and guides. Every entry holds a SKILL.md, is open source"

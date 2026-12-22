@@ -1,8 +1,8 @@
-# Awesome Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Agent Skills, Checked [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > [Agent Skills](https://agentskills.io/) are folders of instructions, scripts and resources, each with a `SKILL.md` file, that coding agents such as Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot load on demand. The format is an open standard.
 
-[![Awesome Agent Skills: every skill checked before it is listed](site/banner.svg)](#contents)
+[![Awesome Agent Skills, Checked: every skill checked before it is listed](site/banner.svg)](#contents)
 
 [![GitHub stars](https://img.shields.io/github/stars/Sagargupta16/awesome-skills?style=flat-square&labelColor=0a0b0d&color=5eb1ff)](https://github.com/Sagargupta16/awesome-skills) [![Contributors](https://img.shields.io/github/contributors/Sagargupta16/awesome-skills?style=flat-square&labelColor=0a0b0d&color=5eb1ff)](https://github.com/Sagargupta16/awesome-skills/graphs/contributors) [![Last commit](https://img.shields.io/github/last-commit/Sagargupta16/awesome-skills?style=flat-square&labelColor=0a0b0d&color=5eb1ff)](https://github.com/Sagargupta16/awesome-skills/commits/main)
 

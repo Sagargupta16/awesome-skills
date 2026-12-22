@@ -2,6 +2,16 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [0.6.1] - 2026-12-22
+
+### Changed
+
+- The list is titled "Awesome Agent Skills, Checked" in README.md, CONTRIBUTING.md, the banner, the social image and the site. Several larger lists are also called "awesome agent skills"; the checks are what sets this one apart. The repository name, site address, badge and install command stay the same.
+
+### Removed
+
+- `orca-starter`: its repository and its owner's account return 404 (#104).
+
 ## [0.6.0] - 2026-12-22
 
 What the most-starred skill repositories do that this list did not. Of the five "awesome skills" repositories with the most stars, four can be installed from; this one could only be read, and most of its visitors were submitters (67 forks to 61 stars).
