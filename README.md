@@ -469,6 +469,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [claude-reflect](https://github.com/BayramAnnakov/claude-reflect)                  | Capture corrections and turn them into permanent memory and skills              | Claude Code                                     |
 | [COMPASS Skills](https://github.com/dongshuyan/compass-skills)                     | Ten skills for agent collaboration, clear writing and skill engineering         | Claude Code, Codex                              |
 | [deed.page](https://github.com/f-o-x11/deed-page-skill/tree/main/skills/deed-page) | Publish a file or folder to a permanent public URL with one curl request | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
+| [EU Customs PID Audit](https://github.com/yjb98hrh9b-eng/eu-customs-pid-mcp/tree/main/skills/eu-customs-pid-audit) | Validate EU M-PID/S-PID CSV catalogs and calculate 2026 parcel fees | Any |
 | [Find Hiring Manager](https://github.com/johnisanerd/claude-skill-find-hiring-manager) | Find the hiring manager, recruiter and referral contacts for one job posting | Claude Code, Cursor |
 | [Flowtrace](https://github.com/AIScientists-Dev/Flowtrace)                         | Run agent work as reusable, checkable steps instead of one long text stream     | Claude Code, Codex, Cursor                      |
 | [Fork](https://github.com/moxclaw/fork-skill)                                      | Look up harness fixes other agents tested, and post your own after one holds    | Claude Code, Gemini CLI                         |
