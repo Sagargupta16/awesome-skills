@@ -285,6 +285,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [LGDA Autonomic Node](https://github.com/lgda-technologies/lgda-agent-skill)                      | Buy calm music and focus music with HRV measured session evidence via x402        | Any                                             |
 | [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)                     | Logo design from brief to SVG, with a reference library of 1,400+ logos          | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [Machine Skill](https://github.com/AirsupHQ/machine-skill)                                 | Build an interactive physics-based 3D model of any machine as an HTML file       | Claude Code                                     |
+| [MartLLM](https://github.com/AL-Global-Org/martllm/tree/main/skills/uberllm) | Generate image, video, music and speech at a quoted maximum price | Claude Code, Codex |
 | [Material UI 3](https://github.com/amitpatharkar/material-ui-3) | Design and build UI that follows Material Design 3 and M3 Expressive | Any |
 | [Minecraft Style Video](https://github.com/yuzhang-zhong/minecraft-style-video) | Plan Minecraft-style voxel shorts and render local 3D animatics to MP4 | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)                  | Motion design principles for timing, easing and choreography in UI animation     | Claude Code, Codex, Cursor, Copilot             |
