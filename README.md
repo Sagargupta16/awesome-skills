@@ -393,6 +393,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Open SEO MCP Skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills)       | SEO and GEO skills for keyword research, rank tracking and site audits           | Claude Code                                     |
 | [Prompt Master](https://github.com/nidhinjs/prompt-master)                         | Writes tool-specific prompts for AI tools, from coding agents to image models    | Claude Code                                     |
 | [prompt-enhancer-skill](https://github.com/SanderNL10/prompt-enhancer-skill) | Turns rough prompts into clean, strict-scope, plain-text prompts for any model | Any |
+| [readable-markdown](https://github.com/Chiadok/eazyreader/tree/main/skills/readable-markdown) | Restyles long Markdown with clear headings, short paragraphs, lists and a TL;DR | Any |
 | [Resume Skills](https://github.com/Paramchoudhary/ResumeSkills)                    | Skills for resume optimization, job applications and career development          | Claude Code                                     |
 | [Self Media Skills](https://github.com/yanhua1010/self-media-content-workflow)     | Social media content skills from brief and research to copy and review           | Claude Code, Codex, Cursor                      |
 | [Sepia](https://github.com/Nanako0129/sepia)                                       | De-AI editing for fiction and professional documents, with a general router      | Claude Code, Codex                              |
