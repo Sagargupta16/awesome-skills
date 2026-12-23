@@ -214,6 +214,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [pg-aiguide](https://github.com/timescale/pg-aiguide)                                                              | PostgreSQL table design and query skills with version-aware manual search       | Claude Code, Codex, Cursor, Gemini CLI |
 | [Redis agent skills](https://github.com/redis/agent-skills)                                                        | Redis skills with Claude Code and Codex plugin packaging                        | Claude Code, Codex                     |
 | [Trading Skills](https://github.com/staskh/trading_skills)                                                         | Options and equity analysis skills with technicals, Greeks and risk metrics     | Claude Code, Cursor                    |
+| [Tron USDT Verify](https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/tree/main/skills/tron-usdt-verify) | Validate TRON addresses and verify watch-only USDT TRC20 transfers | Any |
 
 ### Documents & Office
 
