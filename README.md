@@ -221,6 +221,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | Skill                                                              | Description                                                                   | Works with                          |
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------- | ----------------------------------- |
 | [Codex PPT](https://github.com/ningzimu/codex-ppt-skill)           | Generate image-based PPT decks from articles with GPT-Image-2                 | Claude Code, Codex                  |
+| [CSV to XLSX Report](https://github.com/yjb98hrh9b-eng/sheetforge-mcp/tree/main/skills/csv-to-xlsx-report) | Convert CSV and JSON data into styled formula Excel workbooks and HTML KPIs | Any |
 | [Document Signer](https://github.com/shanstud/document-signer-skill) | Sign, merge and split PDFs locally; companion in-browser signer | Any |
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | Build HTML slide decks from scratch or by converting PowerPoint files         | Claude Code, Codex, Gemini CLI      |
 | [Google Workspace CLI](https://github.com/googleworkspace/cli)     | One CLI for Drive, Gmail, Calendar and Sheets, with a skill per service       | Gemini CLI                          |
