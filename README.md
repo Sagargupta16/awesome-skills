@@ -343,6 +343,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------- |
 | [Agent Preflight Lite](https://github.com/gggghf/minglun-liu-skills) | Five-check preflight audit for agent repos with evidence-backed verdict | Claude Code |
 | [AIG Agent Red Team](https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam) | Authorized red-team assessment of agents, MCP servers and skills                | Claude Code, Cursor                 |
+| [Cleanroom DLP Audit](https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp/tree/main/skills/cleanroom-dlp-audit) | Scan git commits, prompts and Office XLSX XML archives for leaked secrets | Any |
 | [Cloudflare security-audit skill](https://github.com/cloudflare/security-audit-skill)              | Multi-phase security audit workflow with independently verified findings        | Any                                 |
 | [ctf-skills](https://github.com/ljagiello/ctf-skills)                                              | CTF skills for web exploitation, pwn, crypto, reverse engineering and forensics | Any                                 |
 | [GRC Skills](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance)            | Compliance guidance for ISO 27001, SOC 2, GDPR, HIPAA and more                  | Claude Code                         |
