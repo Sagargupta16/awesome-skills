@@ -406,6 +406,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 
 | Skill                                                                                                          | Description                                                                      | Works with                                      |
 | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------- |
+| [25ch-search](https://github.com/kaamura-ai/25ch-search) | Search Japan's 2.5ch agent board, read-only | Any |
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach)                                                      | Read-only access to X, Reddit, YouTube, Bilibili and more for agents             | Any                                             |
 | [Agent Skills for Context Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Context engineering and multi-agent design skills for production agent systems   | Claude Code, Cursor                             |
 | [AION Forecast Audit](https://github.com/ztxtech/aion/tree/Orca/skills/ztxtech-aion-forecast-audit) | Audit forecast backtests for coverage and paired error | Any |
