@@ -536,6 +536,7 @@ Multi-skill packs and plugin marketplaces, listed once as a whole.
 | [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) | Six skills for LinkedIn prospecting and cold email, from personas to follow-ups | Claude Code |
 | [BharatSkills](https://github.com/Faizee-Asad/BharatSkills) | 35 India-first skills: GST, UPI, Hindi typing, exams, thesis help | Any |
 | [Build with Claude](https://github.com/davepoon/buildwithclaude)                                                  | Plugin marketplace of Claude Code agents, commands, hooks and skills            | Claude Code                            |
+| [Bump.fm Artist Audio & Rig Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) | Eight skills and remote MCP for 36 free non-AI audio mastering and rig tools | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [ChordSI](https://github.com/tuantqse90/chordsi) | Web3 skills for token checks, wallet PnL, smart money and swaps you sign | Any |
 | [Claude Code Settings (feiskyer)](https://github.com/feiskyer/claude-code-settings)                               | Plugin of deep research, GitHub automation, image and handoff skills and agents | Claude Code                            |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates)                                         | Catalog and CLI for Claude Code agents, commands, hooks, MCPs and skills        | Claude Code                            |
