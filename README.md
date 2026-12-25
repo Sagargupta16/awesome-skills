@@ -598,6 +598,7 @@ Validators, linters, installers and registries for skills.
 ## Community
 
 - [Awesome MCP Servers](https://github.com/Sagargupta16/awesome-mcp-servers) - The sister list: MCP servers, curated and checked by the same CI.
+- [MCPMails Open Directory](https://mcpmails.com/directory) - Free open directory of 450+ MCP servers, Agent Skills (SKILL.md) and x402 APIs with JSON, RSS and llms.txt feeds.
 
 ---
 
