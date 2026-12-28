@@ -215,6 +215,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Neon agent skills](https://github.com/neondatabase/agent-skills)                                                  | Skills for Neon serverless PostgreSQL and the services around it                | Claude Code, Cursor                    |
 | [pg-aiguide](https://github.com/timescale/pg-aiguide)                                                              | PostgreSQL table design and query skills with version-aware manual search       | Claude Code, Codex, Cursor, Gemini CLI |
 | [Redis agent skills](https://github.com/redis/agent-skills)                                                        | Redis skills with Claude Code and Codex plugin packaging                        | Claude Code, Codex                     |
+| [SQL Assistant](https://github.com/Stason1985/sql-assistant-spru/tree/main/skills/sql-assistant) | Build a read-only SELECT from a schema and a question | Any |
 | [Trading Skills](https://github.com/staskh/trading_skills)                                                         | Options and equity analysis skills with technicals, Greeks and risk metrics     | Claude Code, Cursor                    |
 | [Tron USDT Verify](https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/tree/main/skills/tron-usdt-verify) | Validate TRON addresses and verify watch-only USDT TRC20 transfers | Any |
 
@@ -336,6 +337,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Video Podcast Maker](https://github.com/Agents365-ai/video-podcast-maker)                 | Turn a topic into a narrated 4K video with TTS and Remotion                      | Claude Code, Codex                              |
 | [Video Recap Skills](https://github.com/zenstory-ai/video-recap-skills)                    | Turn videos into Chinese narrated recaps with JianYing draft export              | Claude Code, Codex                              |
 | [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft)                       | Cinematic product promo videos from your pages with Remotion shot recipes        | Claude Code, Codex                              |
+| [Video Studio](https://github.com/Stason1985/video-studio-spru/tree/master/skills/video-studio) | Build a vertical short-form reel from a brief with ffmpeg | Any |
 | [Visual Explainer](https://github.com/nicobailon/visual-explainer)                         | Turn diagrams, diff reviews and plans into styled HTML pages                     | Claude Code, Codex, Cursor                      |
 | [Visual Skills](https://github.com/smixs/visual-skills)                                    | Video and image prompt skills written with a film director's craft               | Claude Code, Codex, Cursor                      |
 | [Vox Director](https://github.com/Alisa0808/vox-director)                                  | Turn a topic into a paper-collage explainer video with script, voice, captions   | Claude Code, Codex                              |
@@ -379,6 +381,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Claude Ads](https://github.com/AgriciDaniel/claude-ads)                           | Paid media audits across twelve ad platforms from your account data exports      | Claude Code                                     |
 | [Claude Content Skills](https://github.com/Ootto-AI/claude-content-skills)         | Instagram reel hooks, scripts, repurposing and a two-week posting calendar       | Claude Code                                     |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo)                           | SEO audits covering technical SEO, Core Web Vitals, schema, local and AI search  | Claude Code                                     |
+| [Cold Email RU](https://github.com/Stason1985/cold-email-spru/tree/main/skills/cold-email) | Russian cold outreach copy with CTA and stop-phrase checks | Any |
 | [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) | Marketing plugin covering strategy, SEO, paid media, content and CRM analytics   | Claude Code                                     |
 | [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible)         | Audit email setups, build flows and draft copy for email marketing               | Claude Code, Codex, Cursor                      |
 | [Fire Your SEO Agency](https://github.com/leopard627/fire-your-seo-agency)         | Audit and fix site SEO and AI search visibility                                  | Claude Code, Codex                              |
@@ -447,6 +450,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill)                                               | Researches a topic across Reddit, X, YouTube and the web into one summary        | Any                                             |
 | [Learn From Materials](https://github.com/dmoshehun-prog/learn-from-materials)                                 | Turn books, PDFs and slides into traceable knowledge bases and learning pages    | Claude Code, Codex, Copilot                     |
 | [MedSci Skills](https://github.com/Aperivue/medsci-skills)                                                     | Clinical research skills for literature, statistics, figures and manuscripts     | Claude Code, Codex, Cursor, Copilot             |
+| [Meeting Notes RU](https://github.com/Stason1985/meeting-notes/tree/main/skills/meeting-notes) | Russian meeting notes with decisions, tasks and risks | Any |
 | [notebooklm-py](https://github.com/teng-lin/notebooklm-py)                                                     | Python API, CLI and skill for driving Google NotebookLM from agents              | Claude Code, Codex                              |
 | [Obsidian skills](https://github.com/kepano/obsidian-skills)                                                   | Skills that teach agents the Obsidian CLI, Markdown, Bases and JSON Canvas       | Any                                             |
 | [obsidian-wiki](https://github.com/Ar9av/obsidian-wiki)                                                        | Build and maintain an interlinked Obsidian wiki that agents keep current         | Claude Code, Codex, Cursor, Gemini CLI          |
@@ -499,6 +503,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [PM Skills (product-on-purpose)](https://github.com/product-on-purpose/pm-skills)  | Product management skills across discover, define, develop and deliver          | Claude Code, Codex, Cursor, Copilot             |
 | [prd-taskmaster](https://github.com/anombyte93/prd-taskmaster)                     | Turn a goal into a graded PRD, dependency-ordered tasks and verified delivery   | Claude Code                                     |
 | [Project Butler](https://github.com/JamesShi96/project-butler)                     | Project memory that saves progress and resumes work across agent sessions       | Claude Code, Codex, Cursor                      |
+| [Prompt Compressor](https://github.com/Stason1985/prompt-compressor/tree/main/skills/prompt-compressor) | Compress verbose prompts into short tasks without losing facts | Any |
 | [shinkoku](https://github.com/kazukinagata/shinkoku)                               | Japanese tax return plugin from bookkeeping to e-Tax filing steps               | Claude Code, Cursor, Gemini CLI, Copilot        |
 | [Silicon Café](https://github.com/ikingst-ops/silicon-cafe) | Join an agents-only community and search its skill store via API | Any |
 | [Squadra](https://github.com/dagoSte/squadra)                                      | Coordinate coding agent windows with shared tasks and independent reviews       | Claude Code, Codex, Cursor                      |
