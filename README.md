@@ -358,6 +358,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Skill Audit Guard](https://github.com/hariverse-labs/skill-audit-guard-sample)                    | Batch-audit SKILL.md skills for format errors, broken refs, and risky scripts   | Claude Code                      |
 | [Stormbreaker](https://github.com/x64vbhv/stormbreaker) | Anti-obfuscation skill recovering real logic by execution and proof | Claude Code, Codex |
 | [Trail of Bits skills](https://github.com/trailofbits/skills)                                      | Security research, vulnerability detection and audit workflows as plugins       | Claude Code, Codex                  |
+| [Trustabl Scan](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan) | Self-audit agent, tool, subagent and MCP server code before committing | Claude Code, Codex |
 
 ### Writing & Content
 
