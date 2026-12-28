@@ -370,7 +370,6 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Amazon Skills (Nexscope)](https://github.com/nexscope-ai/Amazon-Skills)           | Keyword research, listing, FBA and PPC skills for Amazon sellers                 | Claude Code, Codex, Cursor                      |
 | [Anti-Defensive Writing](https://github.com/Kiterlin/anti-defensive-writing)       | Remove hedging and stacked disclaimers from academic and technical prose         | Claude Code, Codex                              |
 | [Arabic Writing Skill](https://github.com/a-khalid/arabic-writing-skill) | Arabic proofreading: spelling, grammar, punctuation, structure and rhetoric | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
-
 | [ASO Skills](https://github.com/appeeky/aso-skills)                                | App Store Optimization skills for keywords, metadata and competitor analysis     | Claude Code, Cursor                             |
 | [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills)                        | Complete App Store Optimization platform: keyword research, ranks and audits     | Claude Code, Codex, Cursor                      |
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)              | Audits and rewrites text to remove AI writing patterns, with voice profiles      | Claude Code, Codex                              |
