@@ -572,6 +572,7 @@ Multi-skill packs and plugin marketplaces, listed once as a whole.
 | [SightRadar skills](https://github.com/sightradar-hq/sightradar-skills) | Face search, compare, detect and data deletion through the SightRadar API | Claude Code, Codex, Cursor, Gemini CLI |
 | [Skills for Architects](https://github.com/AlpacaLabsLLC/skills-for-architects)                                   | Skills for architecture studios, real estate and workplace strategy             | Claude Code, Codex                     |
 | [Sno Station Skills](https://github.com/sno-ai/sno-station-skills)                                                | Team-workflow skills such as cross-vendor peer review and verified delivery     | Claude Code, Codex                     |
+| [SpideyData Agent Skills](https://github.com/spideydata/spideydata-skills) | 65 skills for web research, technical SEO, social media, ads and Google Maps | Any |
 | [Tons of Skills](https://github.com/jeremylongshore/tons-of-skills-marketplace)                                   | Plugin marketplace of 400+ plugins and skills with the ccpi installer CLI       | Claude Code                            |
 | [traxy](https://github.com/traxy-ai/traxy-plugin) | AI GTM engine for B2B teams: 7 skills for ICP prospecting MCP and outbound | Claude Code, Cursor |
 | [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp)                                            | Three skills for TikTok outlier research, video ideas and a weekly trend brief  | Claude Code                            |
