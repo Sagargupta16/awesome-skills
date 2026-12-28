@@ -414,6 +414,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [SuperSEO Skills](https://github.com/inhouseseo/superseo-skills)                   | SEO page audits, content briefs, articles and link plans without paste-in data   | Claude Code, Cursor                             |
 | [Unpolish AI Writing](https://github.com/wilu222/unpolish-ai-writing) | Removes AI writing tells, then optionally adds seeded typos at human error rates | Claude Code, Codex, Cursor |
 | [WeChat Article Skills](https://github.com/aiworkskills/wechat-article-skills)     | WeChat account workflow from topics to writing, layout, images and publish       | Claude Code, Codex, Cursor                      |
+| [write-like-me](https://github.com/conorbronsdon/write-like-me) | Builds a voice profile from your own writing, then drafts and checks against it | Claude Code, Codex, Cursor |
 | [X Mentor](https://github.com/alchaincyf/x-mentor-skill)                           | Writing and growth playbook for X distilled from six creators' methods           | Claude Code, Codex, Cursor                      |
 | [yomiyasu](https://github.com/nanaism/yomiyasu)                                    | Refine AI-generated Japanese into natural, readable technical writing            | Claude Code, Codex, Cursor                      |
 
