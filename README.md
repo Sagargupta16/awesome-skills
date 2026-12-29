@@ -269,6 +269,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill)                | Motion graphics videos with Remotion, with motion design craft rules             | Claude Code                                     |
 | [ComfyUI Skills](https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw)                   | Turn ComfyUI workflows into callable agent skills through a CLI                  | Claude Code, Codex                              |
 | [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill)            | Design and critique dashboards with KPI tiles, charts and filters                | Claude Code                                     |
+| [Dashmason](https://github.com/samirmaikap/dashmason) | Build React dashboards from 200+ ready-made charts, tables, menus and forms | Claude Code, Codex |
 | [Design DNA](https://github.com/zanwei/design-dna)                                         | Extract design tokens, style and effects from reference UIs as JSON              | Claude Code, Cursor                             |
 | [design-audit](https://github.com/Stason1985/design-audit) | Find AI-design smells in HTML/CSS: gradient text, glassmorphism, empty | Any |
 | [designlang](https://github.com/Manavarya09/design-extract)                                | Extract a site's design system into tokens, Tailwind and shadcn themes           | Claude Code, Codex, Cursor                      |
