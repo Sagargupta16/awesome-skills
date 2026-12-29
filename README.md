@@ -384,6 +384,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Cold Email RU](https://github.com/Stason1985/cold-email-spru/tree/main/skills/cold-email) | Russian cold outreach copy with CTA and stop-phrase checks | Any |
 | [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) | Marketing plugin covering strategy, SEO, paid media, content and CRM analytics   | Claude Code                                     |
 | [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible)         | Audit email setups, build flows and draft copy for email marketing               | Claude Code, Codex, Cursor                      |
+| [fact-check](https://github.com/conorbronsdon/fact-check) | Checks each claim in a draft against primary sources and logs a verdict | Claude Code, Codex, Cursor |
 | [Fire Your SEO Agency](https://github.com/leopard627/fire-your-seo-agency)         | Audit and fix site SEO and AI search visibility                                  | Claude Code, Codex                              |
 | [Founder Skills (ognjengt)](https://github.com/ognjengt/founder-skills)            | Copywriting, marketing and product skills for founders and creators              | Claude Code                                     |
 | [Google Ads Workflow Kit Lite](https://github.com/medenh/google-ads-workflow-kit-lite) | Review redacted Google Ads search terms and scope negative-keyword suggestions | Claude Code, Codex |
