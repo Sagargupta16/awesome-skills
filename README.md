@@ -395,6 +395,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Instagram Skills](https://github.com/sergebulaev/instagram-skills)                | Write Instagram captions, Reels hooks and carousels with approval before publish | Claude Code, Codex                              |
 | [korean-privacy-terms](https://github.com/kimlawtech/korean-privacy-terms)         | Generate privacy policies and terms of service from Korean and global laws       | Claude Code, Codex                              |
 | [LinkedIn Marketing Skills](https://github.com/sergebulaev/linkedin-skills)        | Write LinkedIn posts, comments and replies in your voice, with approval first    | Claude Code, Codex                              |
+| [managing-editor](https://github.com/conorbronsdon/managing-editor) | Plan newsletter issues, rank a backlog and compare how past posts performed | Claude Code, Codex |
 | [Marketing OS](https://github.com/Yuzzyuk/marketing-os)                            | One marketing skill with scored audits, hooks and copy across 14 modules         | Claude Code, Codex, Cursor                      |
 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills)               | Marketing skills for CRO, copywriting, SEO, analytics and growth                 | Any                                             |
 | [Marketing Skills (kostja94)](https://github.com/kostja94/marketing-skills)        | Marketing and SEO workflows covering research, content, channels and launches    | Any                                             |
