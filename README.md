@@ -171,6 +171,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 
 | Skill                                                                          | Description                                                                      | Works with                               |
 | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ---------------------------------------- |
+| [browser-check](https://github.com/Stason1985/browser-check) | Verify web flows on local HTML snapshots: text, selectors, form fields | Any |
 | [Dev Browser](https://github.com/SawyerHood/dev-browser)                       | Browser automation CLI that lets agents drive Chrome with short scripts          | Claude Code, Codex                       |
 | [emailcheck-diagnose](https://github.com/binbin7418-dotcom/emailcheck-diagnose) | Free local email list health check: syntax, typos, disposable, role, MX | Claude Code, Codex, Cursor |
 | [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua/tree/main/skills/heizi-shuohua) | Audit sites, repos, and code with zero-dep probes and Appeals Court clapbacks | Claude Code, Codex, Cursor |
@@ -237,6 +238,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [HumanPen](https://github.com/humanpen/humanpen-skill)               | Native in-place rewrite for whole .docx/.pptx (incl. Arabic body text)        | Claude Code, Codex, Cursor          |
 | [Kami](https://github.com/tw93/Kami)                               | Layout rules and templates for agent-made PDF, PNG and PowerPoint documents   | Claude Code, Codex, Cursor          |
 | [Mck PPT Design](https://github.com/likaku/Mck-ppt-design-skill)   | Consulting-style editable PowerPoint decks with native shapes and charts      | Claude Code, Cursor                 |
+| [office-docs](https://github.com/Stason1985/office-docs) | Build and read DOCX and PPTX files with the Python standard library only | Any |
 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)                | Single-binary CLI that lets agents create and edit Word, Excel and PowerPoint | Claude Code, Codex, Cursor, Copilot |
 | [pdf-report](https://github.com/Stason1985/pdf-report) | Typeset a PDF report from Markdown, CSV or JSON with a Cyrillic font | Any |
 | [translate-book](https://github.com/deusyu/translate-book)         | Translate whole PDF, DOCX or EPUB books in parallel with subagents            | Claude Code, Codex                  |
@@ -282,6 +284,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill)                               | Editable draw.io diagrams from prompts, code, Terraform, SQL and OpenAPI         | Claude Code, Codex, Cursor, Copilot             |
 | [Effective HTML](https://github.com/plannotator/effective-html)                            | Skills for HTML wireframes, prototypes, one-pagers and design artifacts          | Claude Code, Codex                              |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)                                   | Local video editing for agents with 42 FFmpeg tools and output checks            | Claude Code, Codex, Cursor                      |
+| [frontend-ui](https://github.com/Stason1985/frontend-ui) | Offline HTML/CSS audit: accessibility, contrast, semantics, responsive pitfalls | Any |
 | [ghost-editor](https://github.com/kurbaitaev/ghost-editor)                                 | Edit raw talking-head recordings into finished reels with preset styles          | Claude Code                                     |
 | [GPT Image Skill](https://github.com/wuyoscar/GPT-Image2-Skill)                            | GPT Image prompt gallery and CLI for generating and editing images               | Claude Code, Codex                              |
 | [GSAP Skills](https://github.com/greensock/gsap-skills)                                    | Official GSAP skills for the core API, timelines, ScrollTrigger and plugins      | Claude Code, Codex, Cursor, Copilot             |
@@ -395,6 +398,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo)                           | SEO audits covering technical SEO, Core Web Vitals, schema, local and AI search  | Claude Code                                     |
 | [Cold Email RU](https://github.com/Stason1985/cold-email-spru/tree/main/skills/cold-email) | Russian cold outreach copy with CTA and stop-phrase checks | Any |
 | [Content Distributor](https://github.com/HUHANWEN09/zhitong-agent-plugins/tree/main/plugins/content-distributor/skills/social-publishing) | Draft, schedule and cross-post video and text to 14+ social platforms via API | Claude Code, Codex, Cursor |
+| [deliverability](https://github.com/Stason1985/deliverability) | Audit SPF, DKIM and DMARC offline and score bounce risk for an email list | Any |
 | [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) | Marketing plugin covering strategy, SEO, paid media, content and CRM analytics   | Claude Code                                     |
 | [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible)         | Audit email setups, build flows and draft copy for email marketing               | Claude Code, Codex, Cursor                      |
 | [fact-check](https://github.com/conorbronsdon/fact-check) | Checks each claim in a draft against primary sources and logs a verdict | Claude Code, Codex, Cursor |
@@ -547,6 +551,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Darwin Skill](https://github.com/alchaincyf/darwin-skill)                                       | Evaluate, improve and test skills with keep or rollback of each change        | Claude Code                 |
 | [Harness (revfactory)](https://github.com/revfactory/harness)                                    | Design agent teams and the skills they use from a domain description          | Claude Code                 |
 | [skill-creator (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | Anthropic's skill for creating, editing and evaluating other skills           | Claude Code                 |
+| [skill-mcp-builder](https://github.com/Stason1985/skill-mcp-builder) | Generate a publishable skill package and a stdio JSON-RPC MCP server | Any |
 | [skill-up](https://github.com/alibaba/skill-up)                                                  | Evaluate Agent Skills against test cases and evolve them with evidence        | Claude Code, Codex          |
 | [SkillForge](https://github.com/tripleyak/SkillForge)                                            | Create, test and maintain skills with baseline and with-skill behavior checks | Claude Code, Codex          |
 | [task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all)                        | Meta-skill that logs corrections and gaps and suggests skill improvements     | Claude Code                 |
