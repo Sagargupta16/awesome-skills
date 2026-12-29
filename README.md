@@ -521,7 +521,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | Skill                                                                                            | Description                                                                   | Works with                  |
 | ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- | --------------------------- |
 | [Agent Skills Platform](https://github.com/FrancyJGLisboa/agent-skills-platform)                 | Turn a real workflow into a tested skill and publish it to a team marketplace | Claude Code, Codex, Copilot |
-| [agent-skill-builder](https://github.com/conorbronsdon/agent-skill-builder) | Build, review or migrate agent skills, with a validator that fails on drift | Claude Code |
+| [agent-skill-builder](https://github.com/conorbronsdon/agent-skill-builder) | Build and review agent skills, or migrate Claude Code commands to skills | Claude Code |
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill)                                   | Converts a technical book PDF or document folder into a reusable skill        | Any                         |
 | [Darwin Skill](https://github.com/alchaincyf/darwin-skill)                                       | Evaluate, improve and test skills with keep or rollback of each change        | Claude Code                 |
 | [Harness (revfactory)](https://github.com/revfactory/harness)                                    | Design agent teams and the skills they use from a domain description          | Claude Code                 |
