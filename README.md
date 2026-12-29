@@ -215,6 +215,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Neon agent skills](https://github.com/neondatabase/agent-skills)                                                  | Skills for Neon serverless PostgreSQL and the services around it                | Claude Code, Cursor                    |
 | [pg-aiguide](https://github.com/timescale/pg-aiguide)                                                              | PostgreSQL table design and query skills with version-aware manual search       | Claude Code, Codex, Cursor, Gemini CLI |
 | [Redis agent skills](https://github.com/redis/agent-skills)                                                        | Redis skills with Claude Code and Codex plugin packaging                        | Claude Code, Codex                     |
+| [spreadsheet-insights](https://github.com/Stason1985/spreadsheet-insights) | Summarize CSV and XLSX, find duplicates and outliers, export clean data | Any |
 | [SQL Assistant](https://github.com/Stason1985/sql-assistant-spru/tree/main/skills/sql-assistant) | Build a read-only SELECT from a schema and a question | Any |
 | [Trading Skills](https://github.com/staskh/trading_skills)                                                         | Options and equity analysis skills with technicals, Greeks and risk metrics     | Claude Code, Cursor                    |
 | [Tron USDT Verify](https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/tree/main/skills/tron-usdt-verify) | Validate TRON addresses and verify watch-only USDT TRC20 transfers | Any |
@@ -225,6 +226,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------- | ----------------------------------- |
 | [Codex PPT](https://github.com/ningzimu/codex-ppt-skill)           | Generate image-based PPT decks from articles with GPT-Image-2                 | Claude Code, Codex                  |
 | [CSV to XLSX Report](https://github.com/yjb98hrh9b-eng/sheetforge-mcp/tree/main/skills/csv-to-xlsx-report) | Convert CSV and JSON data into styled formula Excel workbooks and HTML KPIs | Any |
+| [doc-extract](https://github.com/Stason1985/doc-extract) | Extract text and structure from PDF, DOCX, XLSX, PPTX, TXT, MD, HTML | Any |
 | [Document Signer](https://github.com/shanstud/document-signer-skill) | Sign, merge and split PDFs locally; companion in-browser signer | Any |
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | Build HTML slide decks from scratch or by converting PowerPoint files         | Claude Code, Codex, Gemini CLI      |
 | [Google Workspace CLI](https://github.com/googleworkspace/cli)     | One CLI for Drive, Gmail, Calendar and Sheets, with a skill per service       | Gemini CLI                          |
@@ -234,6 +236,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Kami](https://github.com/tw93/Kami)                               | Layout rules and templates for agent-made PDF, PNG and PowerPoint documents   | Claude Code, Codex, Cursor          |
 | [Mck PPT Design](https://github.com/likaku/Mck-ppt-design-skill)   | Consulting-style editable PowerPoint decks with native shapes and charts      | Claude Code, Cursor                 |
 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)                | Single-binary CLI that lets agents create and edit Word, Excel and PowerPoint | Claude Code, Codex, Cursor, Copilot |
+| [pdf-report](https://github.com/Stason1985/pdf-report) | Typeset a PDF report from Markdown, CSV or JSON with a Cyrillic font | Any |
 | [translate-book](https://github.com/deusyu/translate-book)         | Translate whole PDF, DOCX or EPUB books in parallel with subagents            | Claude Code, Codex                  |
 
 ### Design & Frontend
@@ -258,6 +261,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Blender Skills](https://github.com/arjun988/blender-skills)                               | Blender modeling, lighting and animation skills driven through Blender MCP       | Claude Code, Codex, Cursor                      |
 | [Brag](https://github.com/latent-spaces/brag)                                              | Turn a finished project into a short launch video with music and share copy      | Claude Code, Codex                              |
 | [Brand Identity](https://github.com/fatihaydost/brand-identity-skill)                      | Design a logo, typography and palette together with a brand guidelines kit       | Claude Code                                     |
+| [brand-system](https://github.com/Stason1985/brand-system) | Build design tokens from references: palette, type scale, spacing, shadows | Any |
 | [CapCut CLI](https://github.com/renezander030/capcut-cli)                                  | Edit CapCut and JianYing projects from the terminal with a bundled edit skill    | Claude Code, Codex, Cursor                      |
 | [Cinematic Director](https://github.com/wuwangzhang1216/DirectorSKILL)                     | Turn a script into beats, a shot list and keyframe prompts for AI film           | Claude Code                                     |
 | [Cinetic](https://github.com/Leonxlnx/cinetic)                                             | Direct and render launch films and motion design from code                       | Claude Code, Codex, Cursor                      |
@@ -266,6 +270,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [ComfyUI Skills](https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw)                   | Turn ComfyUI workflows into callable agent skills through a CLI                  | Claude Code, Codex                              |
 | [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill)            | Design and critique dashboards with KPI tiles, charts and filters                | Claude Code                                     |
 | [Design DNA](https://github.com/zanwei/design-dna)                                         | Extract design tokens, style and effects from reference UIs as JSON              | Claude Code, Cursor                             |
+| [design-audit](https://github.com/Stason1985/design-audit) | Find AI-design smells in HTML/CSS: gradient text, glassmorphism, empty | Any |
 | [designlang](https://github.com/Manavarya09/design-extract)                                | Extract a site's design system into tokens, Tailwind and shadcn themes           | Claude Code, Codex, Cursor                      |
 | [diagram-design](https://github.com/cathrynlavery/diagram-design)                          | Editorial diagram skill with 45 diagram types, output as HTML and SVG            | Claude Code, Codex, Cursor, Copilot             |
 | [Diorama](https://github.com/sloemo01/diorama)                                             | Playbook and code kit for detailed Three.js dioramas                             | Any                                             |
@@ -289,6 +294,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [HyperFrames Motion Director](https://github.com/geekjourneyx/hyperframes-motion-director) | Plan, produce and review Chinese-first HyperFrames motion videos                 | Any                                             |
 | [Image Prompt Reverse](https://github.com/LunarXuan/image-prompt-reverse)                  | Turn a reference image into a detailed AI image generation prompt                | Codex                                           |
 | [Impeccable](https://github.com/pbakaus/impeccable)                                        | Design vocabulary and hooks that stop agents shipping generic AI-looking UI      | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
+| [landing-composer](https://github.com/Stason1985/landing-composer) | Build a one-page landing from a brief: hero, offer, proof, CTA, form | Any |
 | [LEGO Style Video](https://github.com/yuzhang-zhong/lego-style-video) | Plan LEGO-style brickfilms with consistent minifigures and local MP4 animatics | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [LGDA Autonomic Node](https://github.com/lgda-technologies/lgda-agent-skill)                      | Buy calm music and focus music with HRV measured session evidence via x402        | Any                                             |
 | [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)                     | Logo design from brief to SVG, with a reference library of 1,400+ logos          | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
@@ -299,6 +305,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)                  | Motion design principles for timing, easing and choreography in UI animation     | Claude Code, Codex, Cursor, Copilot             |
 | [Motion Graphics Skills](https://github.com/charlie947/motion-graphics-skills)             | Skills for launch videos and animated charts rendered from code                  | Claude Code, Codex                              |
 | [motion-kit](https://github.com/kiselas/every-frame-is-code) | Draw films, explainers and vertical shorts in code and render them to MP4 | Claude Code, Codex |
+| [motion-rules](https://github.com/Stason1985/motion-rules) | CSS duration and easing tokens plus motion rules with reduced-motion | Any |
 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)                            | Turn flat AI-generated videos into designed motion graphics                      | Claude Code                                     |
 | [Narrator AI CLI Skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill)        | Create movie narration videos by driving the narrator-ai-cli tool                | Claude Code, Cursor                             |
 | [Native Subtitle Quote Image](https://github.com/chengyi-ai/native-subtitle-quote-image)   | Turn video frames and subtitles into 3:4 quote images for social posts           | Claude Code, Codex                              |
@@ -309,6 +316,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit)                | Design skills, brand systems and remixable examples inside your coding agent     | Claude Code, Codex, Cursor, Copilot             |
 | [Orkas Video Studio](https://github.com/Orkas-AI/Orkas-VideoStudio)                        | Compose, generate and edit video from a coding agent via a plan file             | Claude Code, Codex, Cursor                      |
 | [orrery](https://github.com/Sagargupta16/orrery)                                           | Animated cloud architecture diagrams from YAML with official vendor icons        | Claude Code, Codex, Cursor, Gemini CLI          |
+| [page-anatomy](https://github.com/Stason1985/page-anatomy) | Page outline, meta tags and a 14-point pre-publish checklist | Any |
 | [Papermorph](https://github.com/DozenTwelve/Papermorph)                                    | Turn books and textbook PDFs into animated, narrated, interactive web lessons    | Claude Code                                     |
 | [Pixel2Motion](https://github.com/nolangz/pixel2motion)                                    | Turn raster logos into clean SVG and animated logo motion demos                  | Claude Code, Codex                              |
 | [Pretty Mermaid](https://github.com/imxv/Pretty-mermaid-skills)                            | Render Mermaid diagrams to themed SVG, PNG or terminal ASCII locally             | Claude Code, Codex, Cursor, Gemini CLI          |
@@ -458,6 +466,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Obsidian skills](https://github.com/kepano/obsidian-skills)                                                   | Skills that teach agents the Obsidian CLI, Markdown, Bases and JSON Canvas       | Any                                             |
 | [obsidian-wiki](https://github.com/Ar9av/obsidian-wiki)                                                        | Build and maintain an interlinked Obsidian wiki that agents keep current         | Claude Code, Codex, Cursor, Gemini CLI          |
 | [rederive](https://github.com/EricJujianZou/rederive)                                                          | Learn a codebase by re-deriving its design decisions through questions           | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
+| [research-brief](https://github.com/Stason1985/research-brief) | Dossier with sources, key facts and double-checked numbers for a topic | Any |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)                               | Large science skill library for biology, chemistry, medicine and data analysis   | Claude Code, Codex, Cursor                      |
 | [Serenity Stock Choke](https://github.com/fadewalk/serenity-stock-choke)                                       | Supply chain bottleneck framework for screening A-share, HK and US stocks        | Claude Code, Codex, Cursor                      |
 | [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)                 | Social media research workflows across TikTok, Instagram, YouTube and Reddit     | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
@@ -494,6 +503,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [huashu-mac-use](https://github.com/alchaincyf/huashu-mac-use)                     | Drive macOS native apps without APIs and keep evidence of each step             | Claude Code, Codex, Cursor                      |
 | [i-have-adhd](https://github.com/ayghri/i-have-adhd)                               | Makes agents lead with the answer in short, skimmable, ADHD-friendly replies    | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [itr-wala](https://github.com/karanb192/itr-wala)                                  | Compute and file Indian income tax returns with tested tax code                 | Claude Code, Codex, Gemini CLI                  |
+| [lead-qualifier](https://github.com/Stason1985/lead-qualifier) | Score inbound leads by budget, timing and need, then draft a reply | Any |
 | [Loopy](https://github.com/Forward-Future/loopy)                                   | Find, audit, craft and run reusable AI agent loops from a catalog               | Claude Code, Codex, Cursor                      |
 | [makerskills](https://github.com/coreyhaines31/makerskills)                        | Skills for indie operators: decisions, research, second brain, content          | Claude Code, Codex, Cursor                      |
 | [marksweep](https://github.com/kaamura-ai/marksweep) | Approval-gated housekeeping for agent memory and workspaces | Any |
@@ -507,6 +517,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [PM Skills](https://github.com/phuryn/pm-skills)                                   | Product management skills from discovery and strategy to launch and growth      | Claude Code, Codex                              |
 | [PM Skills (product-on-purpose)](https://github.com/product-on-purpose/pm-skills)  | Product management skills across discover, define, develop and deliver          | Claude Code, Codex, Cursor, Copilot             |
 | [prd-taskmaster](https://github.com/anombyte93/prd-taskmaster)                     | Turn a goal into a graded PRD, dependency-ordered tasks and verified delivery   | Claude Code                                     |
+| [price-tracker](https://github.com/Stason1985/price-tracker) | Track price history per link: change, min, max, jump flags, CSV export | Any |
 | [Project Butler](https://github.com/JamesShi96/project-butler)                     | Project memory that saves progress and resumes work across agent sessions       | Claude Code, Codex, Cursor                      |
 | [Prompt Compressor](https://github.com/Stason1985/prompt-compressor/tree/main/skills/prompt-compressor) | Compress verbose prompts into short tasks without losing facts | Any |
 | [shinkoku](https://github.com/kazukinagata/shinkoku)                               | Japanese tax return plugin from bookkeeping to e-Tax filing steps               | Claude Code, Cursor, Gemini CLI, Copilot        |
