@@ -81,6 +81,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 
 ### Development
 
+- [blackice-skills](https://github.com/MoonlightClarity/blackice-skills) - 156 portable Apache-2.0 reasoning, verification, root-cause debugging, research, and first-principles (`fp-*`) Agent Skills exported from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`) with full version provenance.
 | Skill                                                                                                         | Description                                                                      | Works with                                      |
 | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------- |
 | [Addy Osmani agent skills](https://github.com/addyosmani/agent-skills)                                        | Production-minded engineering skills covering requirements, review and delivery  | Any                                             |
