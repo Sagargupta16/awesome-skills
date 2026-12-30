@@ -219,7 +219,9 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [pg-aiguide](https://github.com/timescale/pg-aiguide)                                                              | PostgreSQL table design and query skills with version-aware manual search       | Claude Code, Codex, Cursor, Gemini CLI |
 | [Redis agent skills](https://github.com/redis/agent-skills)                                                        | Redis skills with Claude Code and Codex plugin packaging                        | Claude Code, Codex                     |
 | [spreadsheet-insights](https://github.com/Stason1985/spreadsheet-insights)                                         | Summarize CSV and XLSX, find duplicates and outliers, export clean data         | Any                                    |
-| [SQL Assistant](https://github.com/Stason1985/sql-assistant-spru/tree/main/skills/sql-assistant)                   | Build a read-only SELECT from a schema and a question                           | Any                                    |
+| [SQL Assistant]
+| (https://github.com/Stason1985/sql-assistant-spru/tree/main/skills/sql-assistant)                   | Build a read-only SELECT from a schema and a question                           | Any                                    |
+| [sql-safety-and-tuning](https://github.com/gustavolima007/sql-safety-and-tuning) | Safe SQL writes and tuning that proves the result is unchanged | Any |
 | [Trading Skills](https://github.com/staskh/trading_skills)                                                         | Options and equity analysis skills with technicals, Greeks and risk metrics     | Claude Code, Cursor                    |
 | [Tron USDT Verify](https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/tree/main/skills/tron-usdt-verify)              | Validate TRON addresses and verify watch-only USDT TRC20 transfers              | Any                                    |
 
