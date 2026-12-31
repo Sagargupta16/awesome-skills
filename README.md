@@ -426,6 +426,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Marketing OS](https://github.com/Yuzzyuk/marketing-os)                                                                                   | One marketing skill with scored audits, hooks and copy across 14 modules         | Claude Code, Codex, Cursor                      |
 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills)                                                                      | Marketing skills for CRO, copywriting, SEO, analytics and growth                 | Any                                             |
 | [Marketing Skills (kostja94)](https://github.com/kostja94/marketing-skills)                                                               | Marketing and SEO workflows covering research, content, channels and launches    | Any                                             |
+| [Movoa Unlimited Video](https://github.com/abirhasan7636/movoa-unlimited-video-kit)                                                       | Multi-shot AI video prompts with native synced audio via MCP and OpenAPI 3.1     | Claude Code, Codex, Cursor, Gemini CLI, Copilot |
 | [natural-japanese](https://github.com/coji/natural-japanese)                                                                              | Rewrite AI-written Japanese work documents to read naturally, adding no facts    | Claude Code, Codex, Cursor                      |
 | [NotFair Plugin](https://github.com/nowork-studio/notfair-plugin)                                                                         | SEO, GEO, paid media and analytics marketing workflows for agents                | Claude Code, Codex, Cursor                      |
 | [Oh Story](https://github.com/zenstory-ai/oh-story-claudecode)                                                                            | Web novel writing skills from trend scanning to outline, drafting and covers     | Claude Code, Codex                              |
@@ -449,7 +450,6 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [write-like-me](https://github.com/conorbronsdon/write-like-me)                                                                           | Builds a voice profile from your own writing, then drafts and checks against it  | Claude Code, Codex, Cursor                      |
 | [X Mentor](https://github.com/alchaincyf/x-mentor-skill)                                                                                  | Writing and growth playbook for X distilled from six creators' methods           | Claude Code, Codex, Cursor                      |
 | [yomiyasu](https://github.com/nanaism/yomiyasu)                                                                                           | Refine AI-generated Japanese into natural, readable technical writing            | Claude Code, Codex, Cursor                      |
-| **[Movoa Unlimited Video](https://github.com/abirhasan7636/movoa-unlimited-video-kit)** | Multi-shot AI video prompts with native synced audio via MCP and OpenAPI 3.1 |
 
 ### Research & Knowledge
 
