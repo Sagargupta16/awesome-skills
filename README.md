@@ -449,6 +449,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [write-like-me](https://github.com/conorbronsdon/write-like-me)                                                                           | Builds a voice profile from your own writing, then drafts and checks against it  | Claude Code, Codex, Cursor                      |
 | [X Mentor](https://github.com/alchaincyf/x-mentor-skill)                                                                                  | Writing and growth playbook for X distilled from six creators' methods           | Claude Code, Codex, Cursor                      |
 | [yomiyasu](https://github.com/nanaism/yomiyasu)                                                                                           | Refine AI-generated Japanese into natural, readable technical writing            | Claude Code, Codex, Cursor                      |
+| **[Movoa Unlimited Video](https://github.com/abirhasan7636/movoa-unlimited-video-kit)** | Multi-shot AI video prompts with native synced audio via MCP and OpenAPI 3.1 |
 
 ### Research & Knowledge
 
