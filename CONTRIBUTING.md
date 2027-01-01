@@ -131,7 +131,7 @@ Being new is not a reason to hold back. If you would rather not open a pull requ
 4. Make sure all checks pass:
    - **Validate format** -- structure, duplicates, description length, the Works with list
    - **Check links** -- every URL resolves
-   - **Check submitted entries** -- the `SKILL.md`, licence, maintenance and archived state; it holds any change to `README.md` outside the skill table rows (a bullet, prose, a heading, a link), or a row it cannot verify, for a maintainer
+   - **Check submitted entries** -- the `SKILL.md`, licence, maintenance and archived state; it holds any change to `README.md` besides new table rows (an edited or removed entry, a bullet, prose, a heading), or a row it cannot verify, for a maintainer
 
    On a pull request, **Validate format** only fails on problems your change
    introduces. If `main` already has a bad row, it is listed for the record but
@@ -141,7 +141,7 @@ Being new is not a reason to hold back. If you would rather not open a pull requ
 A maintainer still reads what lands, and may follow up if a description reads promotionally or it is unclear what the skill does. Four things keep a pull request from merging itself:
 
 - **It touches anything beyond `README.md`** -- `CHANGELOG.md`, a workflow, a script, a test, tooling config. Those are the maintainer's, or change what the checks verify, so a person looks first.
-- **It changes `README.md` outside the skill table rows, removes an entry, or adds a row the checks cannot verify.** A removal needs a stated reason, which only a person can read; correcting a link or a name is not a removal. Only a table row is checked for a `SKILL.md`; the bullet sections hold vendor repositories, tools and articles, prose and headings are the list's own, and a link outside GitHub has no `SKILL.md` the checks can read. **Check submitted entries** stays red until a maintainer reviews it, applies `maintainer-override` and merges it by hand.
+- **It does anything to `README.md` besides adding table rows, or adds a row the checks cannot verify.** Changing or removing an entry, a corrected link included, needs a reason that only a person can read. Reordering rows or changing their padding, as `validate.py --fix` does, is fine. Only a table row is checked for a `SKILL.md`; the bullet sections hold vendor repositories, tools and articles, prose and headings are the list's own, and a link outside GitHub has no `SKILL.md` the checks can read. **Check submitted entries** stays red until a maintainer reviews it, applies `maintainer-override` and merges it by hand.
 - **You have not starred the repository.** A star is required before a pull request merges itself. Without one it waits, marked `missing-star`, and starring releases it: the label comes off and it merges once the checks pass. A maintainer can also merge it by hand. A star never gets an entry past a failing check.
 - **It carries the `maintainer-override` label**, which bypasses the submission gate. That is a maintainer's judgement call, so whoever applied it merges by hand.
 
@@ -189,7 +189,7 @@ lychee --config lychee.toml README.md CONTRIBUTING.md
 
 ## Updating or removing an entry
 
-**Updating** -- open a pull request and explain what changed. Renames, moved repositories, new agents in Works with, and corrected descriptions are all welcome, and correcting someone else's entry is a genuinely useful contribution.
+**Updating** -- open a pull request and explain what changed. Renames, moved repositories, new agents in Works with, and corrected descriptions are all welcome, and correcting someone else's entry is a genuinely useful contribution. A maintainer reads and merges these by hand.
 
 **Removing** -- if a listed skill is dead, archived, no longer holds a `SKILL.md`, or has become malicious, open an issue or a pull request that says which and why. Removals need a stated reason: people rely on this list, so entries are not dropped silently.
 

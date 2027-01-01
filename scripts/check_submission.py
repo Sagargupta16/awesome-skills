@@ -23,7 +23,6 @@ from __future__ import annotations
 
 import argparse
 import base64
-import difflib
 import http.client
 import io
 import json
@@ -35,8 +34,10 @@ import tomllib
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
+from itertools import zip_longest
 from pathlib import Path
 
 import gitref
@@ -490,121 +491,81 @@ def added_rows(base_ref: str) -> list:
     return [sub for key, sub in after.items() if key not in before]
 
 
-def _table_line(line: str) -> str:
-    """A table header or separator without its padding, which follows the widest row."""
-    text = re.sub(r"\s*\|\s*", "|", line.strip())
-    if set(text) <= set("|:-"):
-        text = re.sub(r"-+", "-", text)  # a separator, whatever its width
-    return text
+# Cells hold plain text: no link, autolink, HTML, escape or entity, each of which
+# would put something on the list that inspect() never looks at.
+CELL = r"(?:(?!://|www\.|&#?\w+;)[^|\\<>@\[\]])+"
+NEW_ROW_RE = re.compile(
+    rf"\|\[{CELL}\]\(https://[a-z0-9.-]+(?:[/?#][\w./~%+=&:@!,;*#?-]*)?\)"
+    rf"\|{CELL}\|{CELL}\|",
+    re.IGNORECASE,
+)
+ENTRY_HEADERS = {f"|{'|'.join(cols)}|" for cols in validate.TABLE_HEADERS.values()}
 
 
-def table_row_lines(lines: list) -> set:
-    """Line numbers of the rows in the skill and Collections tables."""
-    entries, _, _ = validate.parse(lines)
-    return {e.line for s in validate.TABLE_HEADERS for e in entries.get(s, [])}
+def split_readme(text: str) -> tuple:
+    """([(line number, line)] outside the entry rows, [a Counter of rows per table]).
 
-
-def outside_rows(lines: list) -> tuple:
-    """(fixed lines, [(line number, text)] for every line that is not a table row).
-
-    Both sides go through `validate.py --fix` first, as the tidy bot would, so its
-    sorting, re-padding and trimming never count. Every other line is compared as
-    written, blank lines and indentation included: four spaces turn a fence or a
-    paragraph into code, and a blank line ends a table. Only a table's header and
-    separator lose their padding, since a wider row re-pads them.
+    Only the padding of a table line is dropped, and only ASCII spaces count as
+    padding: GitHub reads a no-break space as text, which ends a table early.
     """
-    fixed = validate.fix(lines)
-    rows = table_row_lines(fixed)
-    kept = []
-    for i, line in enumerate(fixed, 1):
-        if i in rows:
-            continue
-        text = line.rstrip("\n")
-        kept.append((i, _table_line(text) if text.startswith("|") else text))
-    return fixed, kept
+    rest, tables = [], []
+    in_table = False
+    for n, raw in enumerate(readme_lines(text), 1):
+        line = raw.rstrip("\r\n")
+        if line.startswith("|"):
+            line = re.sub(r" *(?<!\\)\| *", "|", line)
+            if in_table:
+                tables[-1][line] += 1
+                continue
+            if set(line) <= set("|:-"):
+                line = re.sub(r"-+", "-", line)
+                in_table = bool(rest) and rest[-1][1] in ENTRY_HEADERS
+                if in_table:
+                    tables.append(Counter())
+        else:
+            in_table = False
+        rest.append((n, line))
+    return rest, tables
 
 
-def listed(text: str) -> list:
-    """Every entry on the list, table rows and bullets alike."""
-    entries, _, _ = validate.parse(readme_lines(text))
-    return [
-        e
-        for section, rows in entries.items()
-        if section not in validate.NON_ENTRY_SECTIONS
-        for e in rows
-    ]
+def held_changes(base_ref: str) -> list:
+    """Why a maintainer has to read this change; empty when it only adds entries.
 
+    An allow list: every line outside the entry tables is as it was, every row a
+    table had is still in it, and every row it gained is one plain entry. Row
+    order and padding are free, because `validate.py --fix` changes both.
+    Whatever else a change does is held, whether or not anyone has thought of it.
 
-def removed_entries(base_ref: str) -> list:
-    """Entries this change drops: neither their link nor their name is left.
-
-    A removal needs a stated reason (CONTRIBUTING.md), which only a person can
-    read, and changed_lines() skips table rows. The comparison is
-    with the commit the change branched from, so an entry that reached main
-    since then does not read as removed. A new link or a new name alone is a
-    correction, not a removal.
+    The comparison is with the commit the change branched from, so an entry that
+    reached main since then does not read as removed.
     """
     base = gitref.fork_point(base_ref) if gitref.is_valid_ref(base_ref) else None
     text, _ = gitref.show(base, "README.md") if base else (None, "")
     if text is None:
-        print(
-            f"warning: cannot tell what this removes from {base_ref!r}", file=sys.stderr
-        )
-        return []
-    head = listed(Path("README.md").read_text(encoding="utf-8"))
-    urls = {validate.normalize_url(e.url) for e in head}
-    names = {e.name.casefold() for e in head}
-    return [
-        f"{e.name} ({e.section})"
-        for e in listed(text)
-        if validate.normalize_url(e.url) not in urls and e.name.casefold() not in names
-    ]
-
-
-def changed_lines(base_ref: str) -> list:
-    """README lines changed outside the skill tables, and entries removed, held.
-
-    Only a table row is checked: added_rows() inspects a new one, and validate.py
-    keeps its cells plain text. Everything else (a bullet in Official or Tools, a
-    bare URL, a reference link, HTML, a heading, prose) used to pass as "No new
-    entries" and merge itself, so CONTRIBUTING.md has a maintainer review it.
-    Those lines are compared in order, not as a set: a second copy of an existing
-    line, such as a code fence, changes how everything after it renders.
-    """
-    text = base_readme(base_ref)
-    if text is None:
-        return []
-    base, before = outside_rows(readme_lines(text))
-    head, after = outside_rows(
-        readme_lines(Path("README.md").read_text(encoding="utf-8"))
-    )
-    matcher = difflib.SequenceMatcher(
-        None, [t for _, t in before], [t for _, t in after], autojunk=False
-    )
-    held = Submission("README.md outside the skill tables", "", "", "")
+        return [f"README.md at {base_ref} could not be read, so nothing was compared."]
 
     def show(line: str) -> str:
-        text = line.rstrip("\n").replace("`", "'")[:100]
+        text = line.replace("`", "'")[:160]
         return f"`{text}`" if text.strip() else "a blank line"
 
-    for tag, b1, b2, h1, h2 in matcher.get_opcodes():
-        if tag == "equal":
-            continue
-        for n, _ in before[b1:b2]:
-            held.hard.append(f"Removes base line {n}: {show(base[n - 1])}")
-        for n, _ in after[h1:h2]:
-            held.hard.append(f"Adds line {n}: {show(head[n - 1])}")
-    held.hard.extend(
-        f"Removes the entry {name.replace('`', chr(39))}. A removal needs a stated reason."
-        for name in removed_entries(base_ref)
-    )
-    if not held.hard:
-        return []
-    held.hard.append(
-        "Only skill table rows are checked for a SKILL.md and a licence. A "
-        f"maintainer reviews the lines above and applies `{OVERRIDE_LABEL}` to merge."
-    )
-    return [held]
+    before, had = split_readme(text)
+    after, has = split_readme(Path("README.md").read_text(encoding="utf-8"))
+    for (_, old), (n, new) in zip_longest(before, after, fillvalue=(None, None)):
+        if old != new:
+            where = f"line {n}: {show(new)}" if n else "the end of the file"
+            return [f"It changes more than entry rows, first at {where}."]
+    reasons = []
+    for old, new in zip(had, has):
+        reasons += [
+            f"It changes or removes an entry that is on the list: {show(row)}."
+            for row in old - new
+        ]
+        reasons += [
+            f"It adds a row that is not one link and two plain-text cells: {show(row)}."
+            for row in new - old
+            if not (row.isprintable() and NEW_ROW_RE.fullmatch(row))
+        ]
+    return reasons
 
 
 def inspect(sub: Submission) -> None:
@@ -926,13 +887,32 @@ def check_readme(sub: Submission, slug: str, ref: str, folder: str) -> None:
         )
 
 
-def render(subs: list, override: bool) -> tuple[str, bool]:
+def render_held(held: list, override: bool) -> list:
+    """The block that holds a change for a maintainer."""
+    if not held:
+        return []
+    lines = ["### Held for the maintainer", "", *(f"- {reason}" for reason in held), ""]
+    if override:
+        lines.append(f"Accepted by the `{OVERRIDE_LABEL}` label.")
+    else:
+        lines.append(
+            "**Blocking:** only a change that adds entry rows and nothing else merges "
+            "by itself. A maintainer reads this one and adds the "
+            f"`{OVERRIDE_LABEL}` label to merge it."
+        )
+    lines.append("")
+    return lines
+
+
+def render(subs: list, override: bool, held: list = ()) -> tuple[str, bool]:
     lines = ["## Submission check", ""]
     hard_total = sum(len(s.hard) for s in subs)
+    waiting = bool(held) and not override
+    lines.extend(render_held(held, override))
 
     if not subs:
-        lines.append("No new entries detected in `README.md`. Nothing to check.")
-        return "\n".join(lines) + "\n", False
+        lines.append("No new entries detected in `README.md`. Nothing else to check.")
+        return "\n".join(lines) + "\n", waiting
 
     count = len(subs)
     lines.append(f"Found **{count}** new entr{'y' if count == 1 else 'ies'}.")
@@ -956,9 +936,10 @@ def render(subs: list, override: bool) -> tuple[str, bool]:
 
     # Only a real defect in a submitted entry fails the check.
     failing = hard_total > 0 and not override
-    lines.append(render_result(subs, hard_total, override, failing))
+    if failing or not waiting:
+        lines.append(render_result(subs, hard_total, override, failing))
 
-    return "\n".join(lines) + "\n", failing
+    return "\n".join(lines) + "\n", failing or waiting
 
 
 def render_submission(s: Submission) -> list:
@@ -1007,10 +988,9 @@ def main() -> int:
     subs = added_rows(args.base_ref)
     for s in subs:
         inspect(s)
-    subs += changed_lines(args.base_ref)
 
     override = OVERRIDE_LABEL in {label.strip() for label in args.labels.split(",")}
-    report, failing = render(subs, override)
+    report, failing = render(subs, override, held_changes(args.base_ref))
 
     print(report)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
