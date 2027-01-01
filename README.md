@@ -632,6 +632,7 @@ Multi-skill packs and plugin marketplaces, listed once as a whole.
 | [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp)                                             | Three skills for TikTok outlier research, video ideas and a weekly trend brief  | Claude Code                             |
 | [Wondelai skills](https://github.com/wondelai/skills)                                                             | Skills built on business, UX and coding books, plus guided journeys             | Claude Code, Codex, Cursor              |
 | [wshobson/agents](https://github.com/wshobson/agents)                                                             | Plugin marketplace of agents, skills and commands for many coding tools         | Claude Code, Codex, Cursor, Copilot     |
+| [wufei-png skills](https://github.com/wufei-png/skills) | Composable skills for decisions, implementation, review and simplification | Claude Code, Codex |
 
 ## Tools
 
