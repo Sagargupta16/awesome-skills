@@ -384,6 +384,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Trail of Bits skills](https://github.com/trailofbits/skills)                                                     | Security research, vulnerability detection and audit workflows as plugins       | Claude Code, Codex                  |
 | [Treecreeper check-before-install](https://github.com/treecreeper-dev/check/tree/main/plugin/skills/check-before-install) | Look up a skill, plugin or MCP server's record before installing it             | Claude Code                         |
 | [ward-audit](https://github.com/whereisdw/ward/tree/main/skills/ward-audit)                                       | Read-only local audit of Claude Code and Codex logs for secrets and risky calls | Claude Code, Codex                  |
+| [whatileaked](https://github.com/selan-ai/whatileaked/tree/main/skills/whatileaked)                               | Scan local agent transcripts for credentials already sent to the model          | Any                                 |
 
 ### Writing & Content
 
