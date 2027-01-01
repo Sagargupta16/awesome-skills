@@ -855,6 +855,20 @@ def test_render_passes_a_clean_single_entry():
     assert "Result: passed." in report
 
 
+# --- removals ----------------------------------------------------------------
+
+
+def test_removed_entries_reports_a_dropped_row_and_not_a_new_link(
+    git_repo: Path, monkeypatch
+):
+    commit_readme(git_repo, f"## Development\n{ROW_A}\n{ROW_B}\n")
+    moved = ROW_A.replace("acme/alpha", "acme/alpha-2")
+    (git_repo / "README.md").write_text(f"## Development\n{moved}\n", encoding="utf-8")
+    monkeypatch.chdir(git_repo)
+
+    assert check_submission.removed_entries("HEAD") == ["Beta (Development)"]
+
+
 # --- exit code --------------------------------------------------------------
 
 

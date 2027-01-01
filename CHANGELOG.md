@@ -2,6 +2,12 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [0.6.2] - 2027-01-01
+
+### Changed
+
+- The submission check holds a pull request that removes an entry until a maintainer applies `maintainer-override`.
+
 ## [0.6.1] - 2026-12-22
 
 ### Changed

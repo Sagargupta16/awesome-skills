@@ -524,8 +524,45 @@ def outside_rows(lines: list) -> tuple:
     return fixed, kept
 
 
+def listed(text: str) -> list:
+    """Every entry on the list, table rows and bullets alike."""
+    entries, _, _ = validate.parse(readme_lines(text))
+    return [
+        e
+        for section, rows in entries.items()
+        if section not in validate.NON_ENTRY_SECTIONS
+        for e in rows
+    ]
+
+
+def removed_entries(base_ref: str) -> list:
+    """Entries this change drops: neither their link nor their name is left.
+
+    A removal needs a stated reason (CONTRIBUTING.md), which only a person can
+    read, and changed_lines() skips table rows. The comparison is
+    with the commit the change branched from, so an entry that reached main
+    since then does not read as removed. A new link or a new name alone is a
+    correction, not a removal.
+    """
+    base = gitref.fork_point(base_ref) if gitref.is_valid_ref(base_ref) else None
+    text, _ = gitref.show(base, "README.md") if base else (None, "")
+    if text is None:
+        print(
+            f"warning: cannot tell what this removes from {base_ref!r}", file=sys.stderr
+        )
+        return []
+    head = listed(Path("README.md").read_text(encoding="utf-8"))
+    urls = {validate.normalize_url(e.url) for e in head}
+    names = {e.name.casefold() for e in head}
+    return [
+        f"{e.name} ({e.section})"
+        for e in listed(text)
+        if validate.normalize_url(e.url) not in urls and e.name.casefold() not in names
+    ]
+
+
 def changed_lines(base_ref: str) -> list:
-    """README lines added, removed or moved outside the skill tables, held.
+    """README lines changed outside the skill tables, and entries removed, held.
 
     Only a table row is checked: added_rows() inspects a new one, and validate.py
     keeps its cells plain text. Everything else (a bullet in Official or Tools, a
@@ -557,6 +594,10 @@ def changed_lines(base_ref: str) -> list:
             held.hard.append(f"Removes base line {n}: {show(base[n - 1])}")
         for n, _ in after[h1:h2]:
             held.hard.append(f"Adds line {n}: {show(head[n - 1])}")
+    held.hard.extend(
+        f"Removes the entry {name.replace('`', chr(39))}. A removal needs a stated reason."
+        for name in removed_entries(base_ref)
+    )
     if not held.hard:
         return []
     held.hard.append(
