@@ -205,12 +205,15 @@ def _files(*names):
     return ([{"filename": n} for n in names], None)
 
 
-def _release_routes(state: str, *files: str, labels=(), draft=False) -> dict:
+def _release_routes(
+    state: str, *files: str, labels=(), draft=False, base="main"
+) -> dict:
     pull = {
         "mergeable_state": state,
         "head": {"sha": "abc"},
         "labels": [{"name": n} for n in labels],
         "draft": draft,
+        "base": {"ref": base},
     }
     return {
         ("GET", f"repos/{star_check.REPO}/pulls/7/files"): _files(
@@ -334,7 +337,7 @@ def _held_routes(*files: str, heads=("abc",)) -> dict:
 
     def pull(_path):
         last[0] = next(seen, last[0])
-        return {"head": {"sha": last[0]}, "labels": [], "draft": False}, None
+        return {"head": {"sha": last[0]}, "base": {"ref": "main"}}, None
 
     runs = [
         {"id": 11, "name": "Lint", "event": "pull_request", "head_sha": "abc"},
@@ -395,6 +398,27 @@ def test_a_starrers_pull_request_event_approves_its_held_runs(fake):
     star_check.check(_pr() | {"auto_merge": None}, dry_run=False)
 
     assert ("POST", f"repos/{star_check.REPO}/actions/runs/11/approve") in api.writes()
+
+
+@pytest.mark.parametrize("act", ["release", "approve_held"])
+def test_a_pull_request_to_another_branch_is_left_alone(fake, act):
+    """Only main has required checks, so a merge elsewhere would pass none."""
+    api = fake(_held_routes() | _release_routes("clean", base="submission/issue-1"))
+
+    getattr(star_check, act)(_pr(), dry_run=False)
+
+    assert api.writes() == []
+
+
+def test_a_pull_request_moved_off_main_during_the_file_check_is_left(fake):
+    bases = iter(["main", "other"])
+
+    def pull(_path):
+        return {"head": {"sha": "abc"}, "base": {"ref": next(bases)}}, None
+
+    fake(_release_routes("clean") | {("GET", f"repos/{star_check.REPO}/pulls/7"): pull})
+
+    assert star_check.checked_head(_pr()) is None
 
 
 def test_dry_run_writes_nothing(fake):

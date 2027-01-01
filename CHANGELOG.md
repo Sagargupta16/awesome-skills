@@ -8,6 +8,11 @@ Version headings below are documentation milestones. No git tag or GitHub releas
 
 - The submission check passes a pull request by itself only when it adds entry rows to the tables and changes nothing else in README.md. An edited or removed entry, a corrected link included, a bullet, prose, a new table or a row with a link or HTML in a cell is held until a maintainer applies `maintainer-override`.
 
+### Fixed
+
+- A pull request into a branch other than main never merges itself and never has its held checks started by the star check. Only main has required checks, so a star alone was enough to merge one.
+- Auto-merge compares whole file names. A file whose name holds a line break no longer passes as README.md.
+
 ## [0.6.1] - 2026-12-22
 
 ### Changed
