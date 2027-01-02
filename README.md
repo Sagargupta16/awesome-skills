@@ -191,6 +191,7 @@ One skill per row. **Works with** names the agents a skill supports; `Any` means
 | [Site Auditor](https://github.com/Bxci/site-auditor)                                                                           | Audit websites for Hebrew RTL copy, AI-slop design and broken UI                 | Claude Code                              |
 | [StaticBox Staging Checks](https://github.com/staticbox-co/staticbox-staging-checks/tree/main/skills/staticbox-staging-checks) | Check a preview deploy in hosted Chrome for errors, broken assets and overflow   | Claude Code, Codex, Copilot              |
 | [TestMu AI Skills](https://github.com/LambdaTest/agent-skills)                                                                 | Vendor skills for test automation frameworks across 15 plus languages            | Claude Code, Cursor, Gemini CLI, Copilot |
+| [vibexray](https://github.com/xmpuspus/vibexray/tree/main/skills/vibexray) | Review AI-built prototypes for mock features and prepare an engineer handoff | Claude Code, Codex |
 | [Web Quality Skills](https://github.com/addyosmani/web-quality-skills)                                                         | Lighthouse, Core Web Vitals, accessibility and SEO audit and fix skills          | Claude Code, Codex, Cursor               |
 
 ### DevOps & Cloud
